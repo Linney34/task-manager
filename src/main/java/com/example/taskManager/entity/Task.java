@@ -22,18 +22,18 @@ public class Task {
     private Long id;
 
 
-    @Column(nullable = false)
+    @Column(nullable = false, length = 255)
     private String title;
 
 
-    @Column(columnDefinition = "text")
+    @Column(columnDefinition = "text", length = 5000)
     private String description;
 
 
     @Enumerated(EnumType.STRING)
     private TaskStatus status = TaskStatus.TODO;
 
-
+    @Column(columnDefinition = "text", length = 100)
     private String category;
 
 

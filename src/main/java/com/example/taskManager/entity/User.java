@@ -2,6 +2,8 @@ package com.example.taskManager.entity;
 
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.Size;
 import lombok.*;
 
 
@@ -26,13 +28,16 @@ public class User {
 
 
     @Column(nullable = false, unique = true)
+    @Size(min = 3, max = 30)
     private String username;
 
 
     @Column(nullable = false)
+    @Size(min = 8, max = 100)
     private String password;
 
-
+    @Email
+    @Size(max = 100)
     private String email;
 
 
