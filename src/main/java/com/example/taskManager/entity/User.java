@@ -27,7 +27,7 @@ public class User {
     private Long id;
 
 
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false)
     @Size(min = 3, max = 30)
     private String username;
 
@@ -36,8 +36,8 @@ public class User {
     @Size(min = 8, max = 100)
     private String password;
 
-    @Email
     @Size(max = 100)
+    @Column(nullable = false, unique = true)
     private String email;
 
 
