@@ -2,7 +2,6 @@ package com.example.taskManager.mapper;
 
 import com.example.taskManager.dto.TaskCreateRequest;
 import com.example.taskManager.dto.TaskResponse;
-import com.example.taskManager.dto.TaskUpdateRequest;
 import com.example.taskManager.entity.Task;
 import com.example.taskManager.entity.User;
 import com.example.taskManager.repository.TaskRepository;
